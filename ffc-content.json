@@ -1,0 +1,31 @@
+{
+  "domain": "yourexpressivearts.org",
+  "charityName": "Restorative Expressive Arts Corp",
+  "websiteSituation": "New charity domain name and new charity website",
+  "currentWebsiteUrl": "",
+  "domainRegistrar": "No domain yet",
+  "requesterGitHubUsername": "clarkemoyer",
+  "technicalPocGitHubUsername": "reartscorp",
+  "cloudflareZoneControlled": false,
+  "footer": {
+    "email": "reartscorp@gmail.com",
+    "phone": "7083627559",
+    "address": "Chicago, IL",
+    "ein": "99-1579845",
+    "irsStatus": "501(c)(3) (approved)",
+    "guideStarProfileUrl": "https://www.guidestar.org/profile/99-1579845",
+    "guideStarDirectProfileUrl": "https://app.candid.org/profile/15935725/restorative-expressive-arts-corp/?pkId=e115d60f-1499-4a15-9aea-56fe7d8b413d&isActive=true",
+    "socialLinks": [
+      "facebook: https://www.facebook.com/YourExpressiveArts",
+      "linkedin: https://www.linkedin.com/company/restorative-expressive-arts-corp",
+      "instagram: https://www.instagram.com/yourexpressivearts"
+    ],
+    "mission": "To promote health and wellness through expressive arts, restorative practices, and meaningful community engagement.",
+    "donationUrl": "https://www.zeffy.com/en-US/donation-form/donate-to-therapeutic-arts-and-change-lives",
+    "volunteerUrl": "https://www.idealist.org/en/nonprofit/7d160c79242a4deaa090f59819d707b5-restorative-expressive-arts-corp-chicago"
+  },
+  "leadership": [],
+  "generatedUtc": "2026-11-30T01:34:53.5645669Z",
+  "pendingFields": ["team"],
+  "pendingRendered": true
+}

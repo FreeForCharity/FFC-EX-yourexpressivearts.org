@@ -252,65 +252,52 @@ export type SiteConfig = {
 }
 
 export const siteConfig: SiteConfig = {
-  name: 'Free For Charity',
-  tagline: 'Reduce Costs, Increase Impact',
+  name: 'Restorative Expressive Arts Corp',
+  tagline: 'Nonprofit Organization',
   mission:
-    'Free For Charity connects students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
+    'To promote health and wellness through expressive arts, restorative practices, and meaningful community engagement.',
   // Empty = a charity's Donate / Volunteer sections email contactEmail instead.
-  donationUrl: '',
-  volunteerUrl: '',
+  donationUrl:
+    'https://www.zeffy.com/en-US/donation-form/donate-to-therapeutic-arts-and-change-lives',
+  volunteerUrl:
+    'https://www.idealist.org/en/nonprofit/7d160c79242a4deaa090f59819d707b5-restorative-expressive-arts-corp-chicago',
   description:
-    'Free For Charity connects students, professionals, and businesses with nonprofits to reduce costs and increase revenues—putting more resources back into their missions.',
+    'To promote health and wellness through expressive arts, restorative practices, and meaningful community engagement.',
   shortDescription:
-    'Connecting students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
+    'To promote health and wellness through expressive arts, restorative practices, and meaningful community engagement.',
   // Bare origin only (drift-check enforced). The template deploys to the
   // GitHub Pages default URL; the /FFC-IN-FFC_Single_Page_Template subpath
   // comes from NEXT_PUBLIC_BASE_PATH, which siteUrl() folds in at build time.
   // A fork with a custom domain sets its own origin here (and no basePath).
   url: 'https://freeforcharity.github.io',
-  twitterHandle: '@freeforcharity',
-  contactEmail: 'clarkemoyer@freeforcharity.org',
-  keywords: [
-    'nonprofit',
-    'charity',
-    'volunteer',
-    'donate',
-    'free hosting',
-    'domains',
-    'Microsoft 365',
-  ],
+  twitterHandle: '',
+  contactEmail: 'reartscorp@gmail.com',
+  keywords: ['nonprofit', 'charity', 'donate', 'volunteer', 'Restorative Expressive Arts Corp'],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [
-    { label: 'Facebook', href: 'https://www.facebook.com/freeforcharity' },
-    { label: 'X (Twitter)', href: 'https://x.com/freeforcharity1' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/freeforcharity/' },
-    { label: 'GitHub', href: 'https://github.com/FreeForCharity/FFC-IN-FFC_Single_Page_Template' },
+    { label: 'Facebook', href: 'https://www.facebook.com/YourExpressiveArts' },
+    {
+      label: 'LinkedIn',
+      href: 'https://www.linkedin.com/company/restorative-expressive-arts-corp',
+    },
+    { label: 'Instagram', href: 'https://www.instagram.com/yourexpressivearts' },
   ],
-  ein: '46-2471893',
-  foundingDate: '2014',
+  ein: '99-1579845',
   nonprofitStatus: 'https://schema.org/Nonprofit501c3',
-  phone: { display: '(520) 222-8104', tel: '5202228104' },
+  phone: { display: '7083627559', tel: '7083627559' },
   addresses: [
     {
       label: 'Main Address',
-      lines: ['4030 Wake Forrest Road', 'Suite 349', 'Raleigh, NC 27609'],
-      mapUrl:
-        'https://www.google.com/maps/search/?api=1&query=4030+Wake+Forrest+Road+Suite+349+Raleigh+NC+27609',
-    },
-    {
-      label: 'PA Office Address',
-      lines: ['301 Science Park Road, Suite 119', 'State College, PA 16803'],
-      mapUrl:
-        'https://www.google.com/maps/place/Free+For+Charity/@40.7768455,-77.8963305,17z/data=!3m1!4b1!4m6!3m5!1s0x89cea944b44a2e01:0x6fc2d6bf09e00a0f!8m2!3d40.7768415!4d-77.8937556!16s%2Fg%2F11vzvbl2d7?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D',
+      lines: ['Chicago, IL'],
+      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Chicago%2C%20IL',
     },
   ],
   guidestar: {
-    sealUrl: 'https://widgets.guidestar.org/prod/v1/pdp/transparency-seal/9326392/svg',
-    profileUrl:
-      'https://app.candid.org/profile/9326392/free-for-charity/?pkId=7232730a-03b5-467f-a82c-443dcd2122ed&isActive=true',
+    sealUrl: 'https://widgets.guidestar.org/prod/v1/pdp/transparency-seal/15935725/svg',
+    profileUrl: 'https://www.guidestar.org/profile/99-1579845',
     directProfileUrl:
-      'https://www.guidestar.org/profile/shared/bbbe173a-87b9-4af9-a8a2-cae255a95742',
+      'https://app.candid.org/profile/15935725/restorative-expressive-arts-corp/?pkId=e115d60f-1499-4a15-9aea-56fe7d8b413d&isActive=true',
   },
   supportedBy: {
     name: 'Free For Charity',
@@ -319,11 +306,6 @@ export const siteConfig: SiteConfig = {
     legalContactName: 'Clarke Moyer',
     legalContactEmail: 'clarkemoyer@freeforcharity.org',
     cookieContactEmail: 'clarkemoyer@freeforcharity.org',
-  },
-  parentOrg: {
-    name: 'Free For Charity',
-    url: 'https://freeforcharity.org',
-    hubUrl: 'https://freeforcharity.org/hub/',
   },
   taxStatusLabel: 'a US 501c3 Non Profit',
   sections: {
@@ -338,6 +320,10 @@ export const siteConfig: SiteConfig = {
     eventsFacebookPageUrl: 'https://www.facebook.com/freeforcharity',
     microsoftFormUrl: 'https://forms.office.com/r/vePxGq6JqG',
   },
+
+  // Footer-standard fields still awaiting the charity; each renders a visible
+  // 'awaiting information' placeholder until it is filled in.
+  pending: ['team'],
 }
 
 /**
