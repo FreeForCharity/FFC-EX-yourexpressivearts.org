@@ -160,7 +160,7 @@ const Footer: React.FC = () => {
                       href={link.href}
                       target={isExternal ? '_blank' : undefined}
                       rel={isExternal ? 'noopener noreferrer' : undefined}
-                      className="hover:text-[#F58C23] hover:tracking-widest transition-all text-[16px] font-[500]"
+                      className="hover:text-[#A8DCD2] hover:tracking-widest transition-all text-[16px] font-[500]"
                     >
                       {link.name}
                     </Link>
@@ -210,7 +210,7 @@ const Footer: React.FC = () => {
                   <li key={link.name}>
                     <Link
                       href={link.href}
-                      className="hover:text-[#F58C23] hover:tracking-widest transition-all text-[16px] font-[500]"
+                      className="hover:text-[#A8DCD2] hover:tracking-widest transition-all text-[16px] font-[500]"
                     >
                       {link.name}
                     </Link>
@@ -223,7 +223,7 @@ const Footer: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => window.openCookiePreferences?.()}
-                    className="hover:text-[#F58C23] hover:tracking-widest transition-all text-[16px] font-[500]"
+                    className="hover:text-[#A8DCD2] hover:tracking-widest transition-all text-[16px] font-[500]"
                   >
                     Cookie Preferences
                   </button>
@@ -233,7 +233,7 @@ const Footer: React.FC = () => {
                       and the Colorado / Connecticut equivalents). Required to
                       be reachable from every page, which is why it lives here
                       rather than only inside the preferences modal. */}
-                  <SaleShareOptOut className="hover:text-[#F58C23] hover:tracking-widest transition-all text-[16px] font-[500] text-left" />
+                  <SaleShareOptOut className="hover:text-[#A8DCD2] hover:tracking-widest transition-all text-[16px] font-[500] text-left" />
                 </li>
               </ul>
             </nav>
