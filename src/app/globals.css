@@ -48,7 +48,7 @@ body {
 
 body {
   font-family: var(--font-faustina), serif !important;
-  background: var(--color-background);
+  background: var(--color-paper);
   color: var(--color-ink);
 }
 #header {
