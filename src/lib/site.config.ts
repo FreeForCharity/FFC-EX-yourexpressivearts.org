@@ -273,7 +273,7 @@ export const siteConfig: SiteConfig = {
   twitterHandle: '',
   contactEmail: 'reartscorp@gmail.com',
   keywords: ['nonprofit', 'charity', 'donate', 'volunteer', 'Restorative Expressive Arts Corp'],
-  themeColor: '#ffffff',
+  themeColor: '#168c8c',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [
     { label: 'Facebook', href: 'https://www.facebook.com/YourExpressiveArts' },
