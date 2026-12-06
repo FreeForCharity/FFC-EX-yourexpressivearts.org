@@ -101,8 +101,8 @@ const Header: React.FC = () => {
                   <Image
                     src={assetPath('/Images/logo.webp')}
                     alt={siteConfig.name}
-                    width={686}
-                    height={234}
+                    width={1000}
+                    height={389}
                     priority
                     className={`w-auto max-w-none object-contain transition-all duration-300 ${
                       isScrolled ? 'h-7' : 'h-11'
