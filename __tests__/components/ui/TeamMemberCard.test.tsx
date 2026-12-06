@@ -39,6 +39,11 @@ describe('memberInitials', () => {
   it('ignores middle names and extra whitespace', () => {
     expect(memberInitials('  Mary  Anne   Smith ')).toBe('MS')
   })
+  it('skips a leading honorific', () => {
+    expect(memberInitials('Dr. Kellie Martin')).toBe('KM')
+    expect(memberInitials('Rev Jane Doe')).toBe('JD')
+    expect(memberInitials('Dr.')).toBe('D')
+  })
   it('degrades to a placeholder for an empty name', () => {
     expect(memberInitials('   ')).toBe('?')
   })

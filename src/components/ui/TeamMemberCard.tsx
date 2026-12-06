@@ -12,15 +12,20 @@ interface TeamMemberCardProps {
   linkedinUrl?: string
 }
 
+/** Leading titles that the monogram skips. */
+const HONORIFIC = /^(dr|mr|mrs|ms|mx|rev|prof)\.?$/i
+
 /**
  * Build the avatar monogram from a name: the first letter of the first and
  * last whitespace-separated parts (e.g. "Clarke Moyer" -> "CM", "Cher" -> "C").
+ * A leading honorific such as "Dr." is skipped ("Dr. Kellie Martin" -> "KM").
  * We deliberately render initials instead of a photo — LinkedIn's ToS prohibit
  * scraping and there is no API to fetch a third party's portrait by profile
  * URL, so a forking charity never has to source or host member photos.
  */
 export function memberInitials(name: string): string {
-  const parts = name.trim().split(/\s+/).filter(Boolean)
+  const words = name.trim().split(/\s+/).filter(Boolean)
+  const parts = words.length > 1 && HONORIFIC.test(words[0]) ? words.slice(1) : words
   if (parts.length === 0) return '?'
   const first = parts[0].charAt(0)
   const last = parts.length > 1 ? parts[parts.length - 1].charAt(0) : ''
