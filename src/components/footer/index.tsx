@@ -88,7 +88,7 @@ const Footer: React.FC = () => {
               <Link
                 href={guidestarDirectUrl}
                 className="group relative my-4 flex w-full max-w-[230px] items-center justify-between
-                  border-2 border-[#2ea3f2] bg-black px-5 py-2.5 text-[#2ea3f2]
+                  border-2 border-[#A8DCD2] bg-black px-5 py-2.5 text-[#A8DCD2]
                   transition-all duration-300 hover:border-transparent aria-font"
               >
                 <span className="text-[17px] font-medium leading-tight sm:text-[18px] md:text-[20px] transition-transform duration-300 group-hover:-translate-x-1">
@@ -96,7 +96,7 @@ const Footer: React.FC = () => {
                 </span>
 
                 <FiArrowRight
-                  className="h-8 w-8 translate-x-2 opacity-0 text-[#2ea3f2] transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100"
+                  className="h-8 w-8 translate-x-2 opacity-0 text-[#A8DCD2] transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100"
                   strokeWidth={2}
                 />
               </Link>
@@ -246,7 +246,7 @@ const Footer: React.FC = () => {
 
           <div className="space-y-4 text-sm">
             <div className="flex items-start gap-3">
-              <FiMail className="w-10 h-10 text-orange-500 flex-shrink-0 mt-0.5" />
+              <FiMail className="w-10 h-10 text-[#A8DCD2] flex-shrink-0 mt-0.5" />
               <div>
                 <p className="font-[500] text-[22px]">E-mail</p>
                 {isPending('email') ? (
@@ -267,7 +267,7 @@ const Footer: React.FC = () => {
                 with no tel: link. */}
             {isPending('phone') && (
               <div className="flex items-start gap-3">
-                <FiPhone className="w-10 h-10 text-orange-500 flex-shrink-0 mt-0.5" />
+                <FiPhone className="w-10 h-10 text-[#A8DCD2] flex-shrink-0 mt-0.5" />
                 <div>
                   <p className="font-[500] text-[22px]">Call Us Today</p>
                   <PendingNote className={PENDING_NOTE_CLASS} />
@@ -276,7 +276,7 @@ const Footer: React.FC = () => {
             )}
             {phone && (
               <div className="flex items-start gap-3">
-                <FiPhone className="w-10 h-10 text-orange-500 flex-shrink-0 mt-0.5" />
+                <FiPhone className="w-10 h-10 text-[#A8DCD2] flex-shrink-0 mt-0.5" />
                 <div>
                   <p className="font-[500] text-[22px]">Call Us Today</p>
                   <a
@@ -292,7 +292,7 @@ const Footer: React.FC = () => {
             {/* A pending address shows the placeholder, with no map link. */}
             {isPending('address') && (
               <div className="flex items-start gap-3">
-                <FiMapPin className="w-10 h-10 text-orange-500 flex-shrink-0 mt-0.5" />
+                <FiMapPin className="w-10 h-10 text-[#A8DCD2] flex-shrink-0 mt-0.5" />
                 <div>
                   <p className="font-[500] text-[22px]">Address</p>
                   <PendingNote className={PENDING_NOTE_CLASS} />
@@ -308,7 +308,7 @@ const Footer: React.FC = () => {
                 rel="noopener noreferrer"
                 className="flex items-start gap-3 hover:opacity-80 transition-opacity"
               >
-                <FiMapPin className="w-10 h-10 text-orange-500 flex-shrink-0 mt-0.5" />
+                <FiMapPin className="w-10 h-10 text-[#A8DCD2] flex-shrink-0 mt-0.5" />
                 <div>
                   <p className="font-[500] text-[22px]">{address.label}</p>
                   <p className="font-[500] text-[16px] aria-font">
@@ -343,7 +343,7 @@ const Footer: React.FC = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={label}
-                    className="bg-orange-500 p-2 rounded-full hover:bg-orange-600 transition-colors"
+                    className="bg-[#0F6B6B] p-2 rounded-full hover:bg-[#168C8C] transition-colors"
                   >
                     <Icon className="w-6 h-6 text-white" />
                   </a>
@@ -364,7 +364,7 @@ const Footer: React.FC = () => {
           {' | Supported by '}
           <Link
             href={siteConfig.supportedBy.url}
-            className="underline text-[#2EA3F2] hover:text-[#2EA3F2] transition-colors"
+            className="underline text-[#A8DCD2] hover:text-[#A8DCD2] transition-colors"
           >
             {siteConfig.supportedBy.name}
           </Link>
@@ -373,7 +373,7 @@ const Footer: React.FC = () => {
               {' | A project of '}
               <Link
                 href={siteConfig.parentOrg.url}
-                className="underline text-[#2EA3F2] hover:text-[#2EA3F2] transition-colors"
+                className="underline text-[#A8DCD2] hover:text-[#A8DCD2] transition-colors"
               >
                 {siteConfig.parentOrg.name}
               </Link>

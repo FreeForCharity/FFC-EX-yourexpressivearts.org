@@ -232,12 +232,12 @@ const TestimonialSlider: React.FC = () => {
                     {t.location &&
                       (t.locationUrl ? (
                         <a href={t.locationUrl}>
-                          <p className="text-[14px] font-medium text-[#227AB5] aria-font">
+                          <p className="text-[14px] font-medium text-[#0F6B6B] aria-font">
                             {t.location}
                           </p>
                         </a>
                       ) : (
-                        <p className="text-[14px] font-medium text-[#227AB5] aria-font">
+                        <p className="text-[14px] font-medium text-[#0F6B6B] aria-font">
                           {t.location}
                         </p>
                       ))}
@@ -289,7 +289,7 @@ const TestimonialSlider: React.FC = () => {
                 <span
                   className={`block h-2 rounded-full transition-all ${
                     activeIndex === i
-                      ? 'w-8 bg-orange-600'
+                      ? 'w-8 bg-[#168C8C]'
                       : 'w-2 bg-gray-300 group-hover:bg-gray-400'
                   }`}
                 />
