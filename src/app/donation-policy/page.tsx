@@ -118,9 +118,9 @@ export default function DonationPolicy() {
           <p>
             Donations are generally non-refundable. Refund requests, for example for a donation made
             in error, may be granted at the discretion of {name}; contact us at{' '}
-            <ContactEmail email={legal.email} className="text-primary underline" />. An approved
-            refund is returned to the original payment method, and any receipt issued for the
-            refunded amount no longer applies.
+            <ContactEmail email={legal.email} className="text-primary-dark underline" />. An
+            approved refund is returned to the original payment method, and any receipt issued for
+            the refunded amount no longer applies.
           </p>
 
           <h2 className={h2}>Donor Recognition</h2>
@@ -155,7 +155,7 @@ export default function DonationPolicy() {
           <p>
             {name}
             <br />
-            Email: <ContactEmail email={legal.email} className="text-primary underline" />
+            Email: <ContactEmail email={legal.email} className="text-primary-dark underline" />
             {/* Only a configured number is shown, matching the footer's phone guard. */}
             {phone && (
               <>

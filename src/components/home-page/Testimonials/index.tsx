@@ -138,7 +138,7 @@ const TestimonialSlider: React.FC = () => {
   return (
     <section id="testimonials" className="py-16 pb-25 bg-[#FCFCFC]">
       <div className="container mx-auto px-4 max-w-[1150px] text-center">
-        <h2 className="font-bold text-[#E16820] text-[40px] leading-[44px] mb-7">Testimonials</h2>
+        <h2 className="font-bold text-[#0F6B6B] text-[40px] leading-[44px] mb-7">Testimonials</h2>
 
         <div
           role="region"
@@ -195,7 +195,7 @@ const TestimonialSlider: React.FC = () => {
                 if (event.pointerType !== 'mouse') setPaused(true)
               }}
               onWheel={() => targetRef.current !== null && settle()}
-              className="relative flex overflow-x-auto snap-x snap-mandatory overscroll-x-contain scrollbar-hide rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E16820]"
+              className="relative flex overflow-x-auto snap-x snap-mandatory overscroll-x-contain scrollbar-hide rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F6B6B]"
             >
               {testimonials.map((t, idx) => (
                 <div
@@ -232,12 +232,12 @@ const TestimonialSlider: React.FC = () => {
                     {t.location &&
                       (t.locationUrl ? (
                         <a href={t.locationUrl}>
-                          <p className="text-[14px] font-medium text-[#227AB5] aria-font">
+                          <p className="text-[14px] font-medium text-[#0F6B6B] aria-font">
                             {t.location}
                           </p>
                         </a>
                       ) : (
-                        <p className="text-[14px] font-medium text-[#227AB5] aria-font">
+                        <p className="text-[14px] font-medium text-[#0F6B6B] aria-font">
                           {t.location}
                         </p>
                       ))}
@@ -289,7 +289,7 @@ const TestimonialSlider: React.FC = () => {
                 <span
                   className={`block h-2 rounded-full transition-all ${
                     activeIndex === i
-                      ? 'w-8 bg-orange-600'
+                      ? 'w-8 bg-[#168C8C]'
                       : 'w-2 bg-gray-300 group-hover:bg-gray-400'
                   }`}
                 />
