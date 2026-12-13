@@ -379,7 +379,7 @@ const Footer: React.FC = () => {
               <a
                 href={manageHref}
                 rel="noopener"
-                className="underline text-[#2EA3F2] hover:text-[#2EA3F2] transition-colors"
+                className="underline text-[#A8DCD2] hover:text-[#A8DCD2] transition-colors"
               >
                 {MANAGE_THIS_SITE_TEXT}
               </a>
